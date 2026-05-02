@@ -1,0 +1,6 @@
+.confirm-message {
+  padding: 16px 24px;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
